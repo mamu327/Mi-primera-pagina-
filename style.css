@@ -1,0 +1,22 @@
+h1{
+    color: rgba(0, 128, 0, 0.774);
+    font-weight:bolder;
+    text-align: center;
+}
+h2{
+    color: white;
+    font-weight: 30;
+    text-align: center;
+}
+body{
+    background-color: rgb(135, 160, 95);
+}
+
+div{
+    text-align: center;
+}
+p{font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: larger;
+    text-align: calc();
+
+}
